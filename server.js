@@ -11,7 +11,7 @@ const studentInfo = [
 ];
 
 app.get("/all-data", (req, res) => {
-res.json(studentInfo[0])
+res.json(studentInfo)
 });
 
 // step 3: Define a route handler for GET requests to /
@@ -29,5 +29,5 @@ app.get('/contact', (req,res) => {
 
 // Step 4: Start listening on port 3000
 app.listen(3000, function() {
-    console.log('Server is up and running');  
+    console.log('Server is up and running')
 });
